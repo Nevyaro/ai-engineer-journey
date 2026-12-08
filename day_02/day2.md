@@ -6,10 +6,10 @@
 - Pandas: loaded titanic.csv, used head/info/describe, filtered rows, answered 3 questions
 
 ## What I learned
-- (one thing in your own words, e.g. "sorted word as a dictionary key groups anagrams")
+- ( "sorted word as a dictionary key groups anagrams")
 
 ## Where I got stuck
-- (the real thing that confused you, e.g. "& and parentheses in Pandas filters")
+- ( "& and parentheses in Pandas filters")
 
 ## Tomorrow
 - Re-solve Group Anagrams cold, start the next DSA problems, more Pandas
