@@ -1,0 +1,1 @@
+actully i di dnot do anything today just brush up with the path and destination clarity an do some reserch!! about the  my goal.
